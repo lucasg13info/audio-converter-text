@@ -1,0 +1,1 @@
+[0.00s - 11.60s]  This is a test of audio transcription from an mp3 file to a TXT document.
